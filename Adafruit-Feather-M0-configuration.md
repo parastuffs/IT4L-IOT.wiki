@@ -1,5 +1,5 @@
 ## Wiring
-Connect the pins `io1` (top right when usb port on the bottom) and `6` (fourth down from the top left).
+Connect together pins `io1` (top right when usb port on the bottom) and `6` (fourth down from the top left).
 
 ## IDE configuration (Arduino)
 
