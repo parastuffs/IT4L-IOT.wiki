@@ -4,4 +4,7 @@ Configuration:
 
 1. Gateway (not for the students)
 2. [TTN application and device](https://github.com/parastuffs/IT4L-IOT/wiki/TTN-application-and-device-configuration)
-3. Adafruit Feather M0
+3. [Adafruit Feather M0](https://github.com/parastuffs/IT4L-IOT/wiki/Adafruit-Feather-M0-configuration)
+
+## Resources
+- [Using LoraWAN and The Things Network with Feather ](https://learn.adafruit.com/the-things-network-for-feather?view=all) (Despite the deprecation warning at the beginning of the article, it's still valid for us as we use a custom gateway.)
