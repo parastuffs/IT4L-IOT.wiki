@@ -1,3 +1,8 @@
 ## My board says `Error 20` and fails transmitting payloads
 - Try to press the `Reset` button on the Feather M0 board (next to the USB port).
 - Try reprogramming the board.
+
+## `SoftwareSerial.h` is not working on my Feather M0
+This library does not exist for the Feather M0.
+You're probably trying to establish a serial connection between your board and a sensor (such as a GPS).
+You can create another serial connection without relying on an external library, like in [this code snippet](https://gist.github.com/jenschr/66fb68ce94a02e60852436802cf1f0f9).
