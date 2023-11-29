@@ -5,7 +5,8 @@ Welcome to the IT4L-IOT wiki!
 1. Gateway (not for the students)
 2. [TTN application and device](https://github.com/parastuffs/IT4L-IOT/wiki/TTN-application-and-device-configuration)
 3. [Adafruit Feather M0](https://github.com/parastuffs/IT4L-IOT/wiki/Adafruit-Feather-M0-configuration)
-3. [Web interface](https://github.com/parastuffs/IT4L-IOT/wiki/Web-Interface)
+4. [Web interface](https://github.com/parastuffs/IT4L-IOT/wiki/Web-Interface)
+5. [Payload formatting]()
 
 -> [Troubleshooting and common problems](https://github.com/parastuffs/IT4L-IOT/wiki/Troubleshooting)
 
