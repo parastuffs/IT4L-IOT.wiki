@@ -9,3 +9,6 @@ You can create another serial connection without relying on an external library,
 
 ## My sensor does not send the correct value to the micro-controller
 If you are using an analogue input, check that the input actually works correctly. You can easily test it using a three-pins potentiometer: left pin on ground, right pin on voltage supply and middle pin connected to the analogue input to create a voltage divider.
+
+## My IDE sees the board, but it can't upload my code
+Try with another USB cable.
