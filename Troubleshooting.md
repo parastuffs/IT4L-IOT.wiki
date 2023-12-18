@@ -2,6 +2,23 @@
 - Try to press the `Reset` button on the Feather M0 board (next to the USB port).
 - Try reprogramming the board.
 - If you're using a Feather M0, check that pins `io1` (top right when usb port on the bottom) and `6` (fourth down from the top left) are connected together.
+- Check that you don't have conflicting delays in your main loop. For example, this is problematic:
+```C
+void BADloop() {
+  if (millis() - acc_timer > taskDelay) {
+    buildPayload();
+  }
+  functionThatDoesStuff();
+  delay(1000); // This delay prevents the board to send the info in time.
+}
+
+void Betterloop() {
+  if (millis() - acc_timer > taskDelay) {
+    buildPayload();
+    functionThatDoesStuff();
+  }
+}
+```
 
 ## `SoftwareSerial.h` is not working on my Feather M0
 This library does not exist for the Feather M0.
