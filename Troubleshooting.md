@@ -30,3 +30,10 @@ If you are using an analogue input, check that the input actually works correctl
 
 ## My IDE sees the board, but it can't upload my code
 Try with another USB cable.
+
+## I get an error `downlink queue capacity exceeded` in TTN
+You're sending too much data down your MQTT connection. You can clear the queue using the [TTN cli tool](https://www.thethingsindustries.com/docs/the-things-stack/interact/cli/).
+- Download it or install it.
+- Set the correct server: `./ttn-lw-cli use eu1.cloud.thethings.network`
+- Log in: `./ttn-lw-cli login`
+- Clear the queue: `./ttn-lw-cli end-devices downlink clear <application-name> <device-name>`, where `<application-name>` is the unique ID to your application (eg. `healthstrap-team-f`), and `<device-name>` is the unique ID of your device (eg. `lora-device`).
