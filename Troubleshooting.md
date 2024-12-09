@@ -2,6 +2,8 @@
 - Try to press the `Reset` button on the Feather M0 board (next to the USB port).
 - Try reprogramming the board.
 - If you're using a Feather M0, check that pins `io1` (top right when usb port on the bottom) and `6` (fourth down from the top left) are connected together.
+- Check that your [DEVEUI and APPKEY are correct](https://github.com/parastuffs/IT4L-IOT/wiki/Adafruit-Feather-M0-configuration#basic-program-connecting-to-ttn).
+- Check that you [configured the library to the correct frequency plan](https://github.com/parastuffs/IT4L-IOT/wiki/Adafruit-Feather-M0-configuration#library-configuration).
 - Check that you don't have conflicting delays in your main loop. For example, this is problematic:
 ```C
 void BADloop() {
