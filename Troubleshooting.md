@@ -39,3 +39,6 @@ You're sending too much data down your MQTT connection. You can clear the queue 
 - Set the correct server: `./ttn-lw-cli use eu1.cloud.thethings.network`
 - Log in: `./ttn-lw-cli login`
 - Clear the queue: `./ttn-lw-cli end-devices downlink clear <application-name> <device-name>`, where `<application-name>` is the unique ID to your application (eg. `healthstrap-team-f`), and `<device-name>` is the unique ID of your device (eg. `lora-device`).
+
+## The board is recognised, but I can't upload any code
+Try double-cliking on the reset button (on the board). The red LED next to the USB port should start blinking slowly. Once it does, try uploading your code again.
